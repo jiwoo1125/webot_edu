@@ -1,0 +1,22 @@
+# catkin 빌드 산출물
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 편집기 / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# ROS 실행 중 생기는 파일
+*.bag
+*.log

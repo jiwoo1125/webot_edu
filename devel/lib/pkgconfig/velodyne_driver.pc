@@ -1,8 +1,0 @@
-prefix=/home/a/webot_edu/devel
-
-Name: velodyne_driver
-Description: Description of velodyne_driver
-Version: 1.7.0
-Cflags: -I/home/a/webot_edu/devel/include -I/home/a/webot_edu/src/velodyne/velodyne_driver/include
-Libs: -L${prefix}/lib -lvelodyne_input
-Requires: diagnostic_updater dynamic_reconfigure nodelet roscpp tf velodyne_msgs
